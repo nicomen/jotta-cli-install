@@ -61,10 +61,10 @@ READMEs), so there's no interactive re-sort.
 | Failing check | Legs |
 |---|---|
 | installs with signature checking enabled | debian-11-amd64-unstable, debian-11-amd64, debian-11-arm64-unstable, debian-11-arm64, debian-11-armhf-unstable, debian-11-armhf, debian-11-i386-unstable, debian-11-i386 |
-| package is installed | debian-11-amd64-unstable, debian-11-amd64, debian-11-arm64-unstable, debian-11-arm64, debian-11-armhf-unstable, debian-11-armhf, debian-11-i386-unstable, debian-11-i386 |
+| package is installed | aur, debian-11-amd64-unstable, debian-11-amd64, debian-11-arm64-unstable, debian-11-arm64, debian-11-armhf-unstable, debian-11-armhf, debian-11-i386-unstable, debian-11-i386 |
 | repository configured to trust only that key | almalinux-8-amd64-unstable, almalinux-8-amd64, almalinux-8-arm64-unstable, almalinux-8-arm64, almalinux-8-i386-unstable, almalinux-8-i386, registry.access.redhat.com-ubi8-ubi-latest-amd64-unstable, re |
 
-<sub>2026-12-04 06:04 UTC · published version `0.17.176206` · signing key `DD0330E486A55840D37BDE77068CACA1BBF96E71` · [run](https://github.com/nicomen/jotta-cli-install/actions/runs/47277406787)</sub>
+<sub>2026-12-05 14:28 UTC · published version `0.17.176206` · signing key `DD0330E486A55840D37BDE77068CACA1BBF96E71` · [run](https://github.com/nicomen/jotta-cli-install/actions/runs/47529852863)</sub>
 
 <!-- STATUS:END -->
 
